@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1_score
+Logistic Regression,0.0,0.0,0.0,0.0
+Naive Bayes,0.0,0.0,0.0,0.0
+Random Forest,0.0,0.0,0.0,0.0
+Support Vector Machine,0.0,0.0,0.0,0.0
